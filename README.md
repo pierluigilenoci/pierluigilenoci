@@ -8,57 +8,57 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 👷 Check out what I'm currently working on
 
-- [warm-metal/container-image-csi-driver](https://github.com/warm-metal/container-image-csi-driver) - Kubernetes CSI driver for mounting image
-- [litmuschaos/litmus-helm](https://github.com/litmuschaos/litmus-helm) - Helm Charts for the Litmus Chaos Operator &amp; CRDs 
-- [litmuschaos/test-tools](https://github.com/litmuschaos/test-tools) - A set of containerized applications, workload generators that will be consumed by openebs/e2e &amp; openebs/litmus 
-- [litmuschaos/chaos-charts](https://github.com/litmuschaos/chaos-charts) - Repository to hold chaos experiments resource YAML bundles
-- [include-what-you-use/include-what-you-use](https://github.com/include-what-you-use/include-what-you-use) - A tool for use with clang to analyze #includes in C and C&#43;&#43; source files
-- [istio/istio](https://github.com/istio/istio) - Connect, secure, control, and observe services.
-- [kubeflow/mpi-operator](https://github.com/kubeflow/mpi-operator) - Kubernetes Operator for MPI-based applications (distributed training, HPC, etc.)
-- [AliyunContainerService/kube-eventer](https://github.com/AliyunContainerService/kube-eventer) - kube-eventer emit kubernetes events to sinks 
-- [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) - Main repository for Datadog Agent
-- [openebs/dynamic-localpv-provisioner](https://github.com/openebs/dynamic-localpv-provisioner) - Dynamically deploy Stateful Persistent Node-Local Volumes &amp; Filesystems for Kubernetes that is provisioned from simple local filesystem storage.
+- [pierluigilenoci/prettier-plugin-bootstrap](https://github.com/pierluigilenoci/prettier-plugin-bootstrap) - A Prettier plugin for automatic Bootstrap class sorting
+- [kyverno/policy-reporter](https://github.com/kyverno/policy-reporter) - Monitoring and Observability Tool for the PolicyReport CRD with an optional UI.
+- [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
+- [undistro/marvin](https://github.com/undistro/marvin) - Marvin is a CLI tool that scans a k8s cluster by performing CEL expressions to report potential issues, misconfigurations and vulnerabilities.
+- [velero-io/velero](https://github.com/velero-io/velero) - Backup and migrate Kubernetes applications and their persistent volumes
+- [openconfig/kne](https://github.com/openconfig/kne) - 
+- [grafana/grafana](https://github.com/grafana/grafana) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [pierluigilenoci/eslint-plugin-bootstrap-order](https://github.com/pierluigilenoci/eslint-plugin-bootstrap-order) - ESLint plugin to enforce sorted Bootstrap CSS class order
+- [derailed/k9s](https://github.com/derailed/k9s) - 🐶 Kubernetes CLI To Manage Your Clusters In Style!
+- [eslint/eslint](https://github.com/eslint/eslint) - Find and fix problems in your JavaScript code.
 
 
 
 ### 🔨 My recent Pull Requests
 
-- [fix(admin-ui): enable no-unnecessary-condition ESLint rule](https://github.com/keycloak/keycloak/pull/48218) on [keycloak/keycloak](https://github.com/keycloak/keycloak)
-- [ci: use ubuntu:16.04 for build-old-chain-jemalloc job](https://github.com/redis/redis/pull/15064) on [redis/redis](https://github.com/redis/redis)
-- [Add unit tests for iwyu_regex, iwyu_verrs and iwyu_stl_util](https://github.com/include-what-you-use/include-what-you-use/pull/2006) on [include-what-you-use/include-what-you-use](https://github.com/include-what-you-use/include-what-you-use)
-- [fix(iwyu_tool): reduce CPU usage in job polling loop](https://github.com/include-what-you-use/include-what-you-use/pull/2005) on [include-what-you-use/include-what-you-use](https://github.com/include-what-you-use/include-what-you-use)
-- [fix: add parentheses to IWYU_ARRAYSIZE macro expression](https://github.com/include-what-you-use/include-what-you-use/pull/2004) on [include-what-you-use/include-what-you-use](https://github.com/include-what-you-use/include-what-you-use)
-- [docs: fix http:// links and add License/Contributing sections to README](https://github.com/include-what-you-use/include-what-you-use/pull/2003) on [include-what-you-use/include-what-you-use](https://github.com/include-what-you-use/include-what-you-use)
-- [chore: bump Go version to 1.26](https://github.com/kubeflow/mpi-operator/pull/796) on [kubeflow/mpi-operator](https://github.com/kubeflow/mpi-operator)
-- [Honor stderrthreshold when logtostderr is enabled](https://github.com/cert-manager/cert-manager/pull/8667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager)
-- [Honor stderrthreshold when logtostderr is enabled](https://github.com/nats-io/nack/pull/354) on [nats-io/nack](https://github.com/nats-io/nack)
-- [fix: honor stderrthreshold when logtostderr is enabled](https://github.com/cert-manager/cert-manager/pull/8663) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager)
+- [fix(fastify): anchor middleware path regex for exact routes](https://github.com/nestjs/nest/pull/18845) on [nestjs/nest](https://github.com/nestjs/nest)
+- [feat: add wildcard support for policyName in PolicyException](https://github.com/kyverno/kyverno/pull/19027) on [kyverno/kyverno](https://github.com/kyverno/kyverno)
+- [fix: use crypto/rand instead of math/rand for non-cryptographic randomness](https://github.com/grafana/grafana/pull/139611) on [grafana/grafana](https://github.com/grafana/grafana)
+- [fix: prevent index out of range panic in RowSorter/RowEventSorter](https://github.com/derailed/k9s/pull/4442) on [derailed/k9s](https://github.com/derailed/k9s)
+- [fix: opt into fixed klog stderrthreshold behavior](https://github.com/google/cadvisor/pull/3980) on [google/cadvisor](https://github.com/google/cadvisor)
+- [fix: opt into fixed klog stderrthreshold behavior](https://github.com/openkruise/kruise/pull/2688) on [openkruise/kruise](https://github.com/openkruise/kruise)
+- [fix: opt into fixed klog stderrthreshold behavior](https://github.com/Azure/secrets-store-csi-driver-provider-azure/pull/2069) on [Azure/secrets-store-csi-driver-provider-azure](https://github.com/Azure/secrets-store-csi-driver-provider-azure)
+- [fix: opt into fixed klog stderrthreshold behavior](https://github.com/FairwindsOps/pluto/pull/636) on [FairwindsOps/pluto](https://github.com/FairwindsOps/pluto)
+- [fix: opt into fixed klog stderrthreshold behavior](https://github.com/FairwindsOps/nova/pull/502) on [FairwindsOps/nova](https://github.com/FairwindsOps/nova)
+- [fix(kyverno-plugin): make livenessProbe and readinessProbe configurable via values](https://github.com/kyverno/policy-reporter/pull/1611) on [kyverno/policy-reporter](https://github.com/kyverno/policy-reporter)
 
 ### 🔭 Latest releases I've contributed to
 
-- [volcano-sh/kthena](https://github.com/volcano-sh/kthena) [`v0.4.0`](https://github.com/volcano-sh/kthena/releases/tag/v0.4.0) - Kubernetes-native AI serving platform for scalable model serving.
-- [github/spec-kit](https://github.com/github/spec-kit) [`v0.7.3`](https://github.com/github/spec-kit/releases/tag/v0.7.3) - 💫 Toolkit to help you get started with Spec-Driven Development
-- [containerd/containerd](https://github.com/containerd/containerd) [`v2.3.0-beta.2`](https://github.com/containerd/containerd/releases/tag/v2.3.0-beta.2) - An open and reliable container runtime
-- [rancher/cluster-api-provider-rke2](https://github.com/rancher/cluster-api-provider-rke2) [`v0.24.3`](https://github.com/rancher/cluster-api-provider-rke2/releases/tag/v0.24.3) - RKE2 bootstrap and control-plane Cluster API providers.
-- [kubernetes-sigs/azurefile-csi-driver](https://github.com/kubernetes-sigs/azurefile-csi-driver) [`v1.35.2`](https://github.com/kubernetes-sigs/azurefile-csi-driver/releases/tag/v1.35.2) - Azure File CSI Driver
-- [kubernetes-sigs/aws-efs-csi-driver](https://github.com/kubernetes-sigs/aws-efs-csi-driver) [`v3.0.1`](https://github.com/kubernetes-sigs/aws-efs-csi-driver/releases/tag/v3.0.1) - CSI Driver for Amazon EFS https://aws.amazon.com/efs/
-- [argoproj/argo-cd](https://github.com/argoproj/argo-cd) [`v3.4.0-rc5`](https://github.com/argoproj/argo-cd/releases/tag/v3.4.0-rc5) - Declarative Continuous Deployment for Kubernetes
-- [litmuschaos/chaos-charts](https://github.com/litmuschaos/chaos-charts) [`3.28.0`](https://github.com/litmuschaos/chaos-charts/releases/tag/3.28.0) - Repository to hold chaos experiments resource YAML bundles
-- [litmuschaos/litmus-helm](https://github.com/litmuschaos/litmus-helm) [`litmus-core-3.28.1`](https://github.com/litmuschaos/litmus-helm/releases/tag/litmus-core-3.28.1) - Helm Charts for the Litmus Chaos Operator &amp; CRDs 
-- [kubernetes-csi/csi-driver-nfs](https://github.com/kubernetes-csi/csi-driver-nfs) [`v4.13.2`](https://github.com/kubernetes-csi/csi-driver-nfs/releases/tag/v4.13.2) - This driver allows Kubernetes to access NFS server on Linux node.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.14.0`](https://github.com/renovatebot/renovate/releases/tag/45.14.0) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.13.6`](https://github.com/prometheus/prometheus/releases/tag/v3.13.6) - The Prometheus monitoring system and time series database.
+- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.1`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1) - C&#43;&#43; port of ZXing
+- [containerd/containerd](https://github.com/containerd/containerd) [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3) - An open and reliable container runtime
+- [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.19`](https://github.com/Homebrew/brew/releases/tag/7.0.19) - 🍺 The Package Manager for Everywhere
+- [netgroup-polito/CrownLabs](https://github.com/netgroup-polito/CrownLabs) [`v0.16.1`](https://github.com/netgroup-polito/CrownLabs/releases/tag/v0.16.1) - Kubernetes-based remote on-demand environments for labs, assessment &amp; research (VMs &amp; containers)
+- [istio/istio](https://github.com/istio/istio) [`1.30.9`](https://github.com/istio/istio/releases/tag/1.30.9) - Connect, secure, control, and observe services.
+- [kcp-dev/kcp](https://github.com/kcp-dev/kcp) [`v0.33.7`](https://github.com/kcp-dev/kcp/releases/tag/v0.33.7) - Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads.
+- [github/spec-kit](https://github.com/github/spec-kit) [`v1.4.7`](https://github.com/github/spec-kit/releases/tag/v1.4.7) - 💫 Toolkit to help you get started with SDD or any other process!
 
 ### ⭐ Recent Stars
 
-- [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
-- [nikolockenvitz/sap-addon](https://github.com/nikolockenvitz/sap-addon) - Firefox/Chrome Extension for SAP internal webpages
-- [twentyhq/twenty](https://github.com/twentyhq/twenty) - Building a modern alternative to Salesforce, powered by the community.
-- [agynio/gh-pr-review](https://github.com/agynio/gh-pr-review) - GitHub CLI extension that adds full inline PR review comment support — view, navigate, reply to, and resolve review threads directly from the terminal. LLM-ready and ideal for automated PR review agents.
-- [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with Spec-Driven Development
+- [kcp-dev/generic-controlplane](https://github.com/kcp-dev/generic-controlplane) - Generic Control plane for creating Kubernetes like APIs 
+- [kcp-dev/kcp](https://github.com/kcp-dev/kcp) - Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads.
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+- [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) - Claude Skills for Governance, Risk, &amp; Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India&#39;s DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 92% (with skills) vs 53% (without skills). Updated Monthly.
+- [Saddytech/lockbit-rescue](https://github.com/Saddytech/lockbit-rescue) - A toolkit for recovering files encrypted by LockBit 3.0 (&#34;Black&#34;) ransomware without paying the ransom, by exploiting a known keystream-reuse weakness.
 
 ### 💖 Recent followers
 
-- [**@Shwethamuralikrishnaa**](https://github.com/Shwethamuralikrishnaa)
-- [**@sirmmo**](https://github.com/sirmmo)
-- [**@rolloerro**](https://github.com/rolloerro)
-- [**@marcodelpin**](https://github.com/marcodelpin)
-- [**@Wolkenfarmer**](https://github.com/Wolkenfarmer)
+- [**@Dvurechensky**](https://github.com/Dvurechensky)
+- [**@Gloomiest9**](https://github.com/Gloomiest9)
+- [**@gaqx**](https://github.com/gaqx)
+- [**@dporkka**](https://github.com/dporkka)
+- [**@lakshmanpasala**](https://github.com/lakshmanpasala)
