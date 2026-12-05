@@ -37,15 +37,15 @@ Father and DevOps Engineer in Berlin, Germany
 ### 🔭 Latest releases I've contributed to
 
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.15.3`](https://github.com/renovatebot/renovate/releases/tag/45.15.3) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [rancher/cluster-api-provider-rke2](https://github.com/rancher/cluster-api-provider-rke2) [`v0.27.4`](https://github.com/rancher/cluster-api-provider-rke2/releases/tag/v0.27.4) - RKE2 bootstrap and control-plane Cluster API providers.
+- [github/spec-kit](https://github.com/github/spec-kit) [`v1.4.8`](https://github.com/github/spec-kit/releases/tag/v1.4.8) - 💫 Toolkit to help you get started with SDD or any other process!
+- [argoproj/argo-events](https://github.com/argoproj/argo-events) [`v1.9.13`](https://github.com/argoproj/argo-events/releases/tag/v1.9.13) - Event-driven Automation Framework for Kubernetes
+- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.20.8`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.20.8) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 - [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.12.0`](https://github.com/luxury-yacht/app/releases/tag/v2.12.0) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
-- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.29.2`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.29.2) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.14.1`](https://github.com/renovatebot/renovate/releases/tag/45.14.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.13.6`](https://github.com/prometheus/prometheus/releases/tag/v3.13.6) - The Prometheus monitoring system and time series database.
 - [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.1`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1) - C&#43;&#43; port of ZXing
 - [containerd/containerd](https://github.com/containerd/containerd) [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3) - An open and reliable container runtime
-- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.19`](https://github.com/Homebrew/brew/releases/tag/7.0.19) - 🍺 The Package Manager for Everywhere
-- [netgroup-polito/CrownLabs](https://github.com/netgroup-polito/CrownLabs) [`v0.16.1`](https://github.com/netgroup-polito/CrownLabs/releases/tag/v0.16.1) - Kubernetes-based remote on-demand environments for labs, assessment &amp; research (VMs &amp; containers)
-- [istio/istio](https://github.com/istio/istio) [`1.30.9`](https://github.com/istio/istio/releases/tag/1.30.9) - Connect, secure, control, and observe services.
 
 ### ⭐ Recent Stars
 
