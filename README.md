@@ -36,13 +36,13 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
+- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.12.1`](https://github.com/luxury-yacht/app/releases/tag/v2.12.1) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.16.1`](https://github.com/renovatebot/renovate/releases/tag/45.16.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.15.3`](https://github.com/renovatebot/renovate/releases/tag/45.15.3) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [rancher/cluster-api-provider-rke2](https://github.com/rancher/cluster-api-provider-rke2) [`v0.27.4`](https://github.com/rancher/cluster-api-provider-rke2/releases/tag/v0.27.4) - RKE2 bootstrap and control-plane Cluster API providers.
 - [github/spec-kit](https://github.com/github/spec-kit) [`v1.4.8`](https://github.com/github/spec-kit/releases/tag/v1.4.8) - 💫 Toolkit to help you get started with SDD or any other process!
 - [argoproj/argo-events](https://github.com/argoproj/argo-events) [`v1.9.13`](https://github.com/argoproj/argo-events/releases/tag/v1.9.13) - Event-driven Automation Framework for Kubernetes
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.20.8`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.20.8) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
-- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.12.0`](https://github.com/luxury-yacht/app/releases/tag/v2.12.0) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.13.6`](https://github.com/prometheus/prometheus/releases/tag/v3.13.6) - The Prometheus monitoring system and time series database.
 - [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.1`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1) - C&#43;&#43; port of ZXing
 - [containerd/containerd](https://github.com/containerd/containerd) [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3) - An open and reliable container runtime
@@ -52,7 +52,7 @@ Father and DevOps Engineer in Berlin, Germany
 - [kcp-dev/generic-controlplane](https://github.com/kcp-dev/generic-controlplane) - Generic Control plane for creating Kubernetes like APIs 
 - [kcp-dev/kcp](https://github.com/kcp-dev/kcp) - Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
-- [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) - Claude Skills for Governance, Risk, &amp; Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India&#39;s DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 92% (with skills) vs 53% (without skills). Updated Monthly.
+- [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) - Claude Skills for Governance, Risk, &amp; Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India&#39;s DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.
 - [Saddytech/lockbit-rescue](https://github.com/Saddytech/lockbit-rescue) - A toolkit for recovering files encrypted by LockBit 3.0 (&#34;Black&#34;) ransomware without paying the ransom, by exploiting a known keystream-reuse weakness.
 
 ### 💖 Recent followers
