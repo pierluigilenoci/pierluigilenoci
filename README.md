@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.12.1`](https://github.com/luxury-yacht/app/releases/tag/v2.12.1) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.16.1`](https://github.com/renovatebot/renovate/releases/tag/45.16.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.17.1`](https://github.com/renovatebot/renovate/releases/tag/45.17.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [derailed/k9s](https://github.com/derailed/k9s) [`v0.60.0`](https://github.com/derailed/k9s/releases/tag/v0.60.0) - 🐶 Kubernetes CLI To Manage Your Clusters In Style!
+- [kubernetes/autoscaler](https://github.com/kubernetes/autoscaler) [`vertical-pod-autoscaler-chart-0.18.0`](https://github.com/kubernetes/autoscaler/releases/tag/vertical-pod-autoscaler-chart-0.18.0) - Autoscaling components for Kubernetes
+- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.12.1`](https://github.com/luxury-yacht/app/releases/tag/v2.12.1) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
 - [rancher/cluster-api-provider-rke2](https://github.com/rancher/cluster-api-provider-rke2) [`v0.27.4`](https://github.com/rancher/cluster-api-provider-rke2/releases/tag/v0.27.4) - RKE2 bootstrap and control-plane Cluster API providers.
 - [github/spec-kit](https://github.com/github/spec-kit) [`v1.4.8`](https://github.com/github/spec-kit/releases/tag/v1.4.8) - 💫 Toolkit to help you get started with SDD or any other process!
 - [argoproj/argo-events](https://github.com/argoproj/argo-events) [`v1.9.13`](https://github.com/argoproj/argo-events/releases/tag/v1.9.13) - Event-driven Automation Framework for Kubernetes
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.20.8`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.20.8) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.13.6`](https://github.com/prometheus/prometheus/releases/tag/v3.13.6) - The Prometheus monitoring system and time series database.
-- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.1`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1) - C&#43;&#43; port of ZXing
-- [containerd/containerd](https://github.com/containerd/containerd) [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3) - An open and reliable container runtime
 
 ### ⭐ Recent Stars
 
