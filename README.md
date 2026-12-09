@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.20.6`](https://github.com/renovatebot/renovate/releases/tag/45.20.6) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [pingcap/tidb-operator](https://github.com/pingcap/tidb-operator) [`v2.2.0-alpha.14`](https://github.com/pingcap/tidb-operator/releases/tag/v2.2.0-alpha.14) - TiDB operator creates and manages TiDB clusters running in Kubernetes.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.24.6`](https://github.com/renovatebot/renovate/releases/tag/45.24.6) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) [`7.86.1`](https://github.com/DataDog/datadog-agent/releases/tag/7.86.1) - Main repository for Datadog Agent
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.1`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.1) - A secure low code deception runtime framework, leveraging AI for system virtualization.
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.17.0-rc.1`](https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1) - The Prometheus monitoring system and time series database.
+- [grafana/grafana](https://github.com/grafana/grafana) [`v13.4.0`](https://github.com/grafana/grafana/releases/tag/v13.4.0) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
+- [github/spec-kit](https://github.com/github/spec-kit) [`v1.4.9`](https://github.com/github/spec-kit/releases/tag/v1.4.9) - 💫 Toolkit to help you get started with SDD or any other process!
+- [pingcap/tidb-operator](https://github.com/pingcap/tidb-operator) [`v2.2.0-alpha.14`](https://github.com/pingcap/tidb-operator/releases/tag/v2.2.0-alpha.14) - TiDB operator creates and manages TiDB clusters running in Kubernetes.
 - [GoogleContainerTools/config-sync](https://github.com/GoogleContainerTools/config-sync) [`v1.26.0`](https://github.com/GoogleContainerTools/config-sync/releases/tag/v1.26.0) - Config Sync - used to sync Git, OCI and Helm charts to your clusters.
 - [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.13.0`](https://github.com/luxury-yacht/app/releases/tag/v2.13.0) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
-- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.20`](https://github.com/Homebrew/brew/releases/tag/7.0.20) - 🍺 The Package Manager for Everywhere
-- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.13.0`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.13.0) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
-- [derailed/k9s](https://github.com/derailed/k9s) [`v0.60.0`](https://github.com/derailed/k9s/releases/tag/v0.60.0) - 🐶 Kubernetes CLI To Manage Your Clusters In Style!
-- [kubernetes/autoscaler](https://github.com/kubernetes/autoscaler) [`vertical-pod-autoscaler-chart-0.18.0`](https://github.com/kubernetes/autoscaler/releases/tag/vertical-pod-autoscaler-chart-0.18.0) - Autoscaling components for Kubernetes
-- [rancher/cluster-api-provider-rke2](https://github.com/rancher/cluster-api-provider-rke2) [`v0.27.4`](https://github.com/rancher/cluster-api-provider-rke2/releases/tag/v0.27.4) - RKE2 bootstrap and control-plane Cluster API providers.
 
 ### ⭐ Recent Stars
 
