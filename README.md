@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks) [`v4.16.6`](https://github.com/FairwindsOps/goldilocks/releases/tag/v4.16.6) - Get your resource requests &#34;Just Right&#34;
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.27.0`](https://github.com/renovatebot/renovate/releases/tag/45.27.0) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.2`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.2) - C&#43;&#43; port of ZXing
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.21`](https://github.com/Homebrew/brew/releases/tag/7.0.21) - 🍺 The Package Manager for Everywhere
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.29.1`](https://github.com/renovatebot/renovate/releases/tag/45.29.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.17.0`](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) - The Prometheus monitoring system and time series database.
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.14.0`](https://github.com/luxury-yacht/app/releases/tag/v2.14.0) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
+- [FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks) [`v4.16.6`](https://github.com/FairwindsOps/goldilocks/releases/tag/v4.16.6) - Get your resource requests &#34;Just Right&#34;
+- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.2`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.2) - C&#43;&#43; port of ZXing
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd) [`v3.6.6`](https://github.com/argoproj/argo-cd/releases/tag/v3.6.6) - Declarative Continuous Deployment for Kubernetes
 - [github/spec-kit](https://github.com/github/spec-kit) [`v1.5.0`](https://github.com/github/spec-kit/releases/tag/v1.5.0) - 💫 Toolkit to help you get started with SDD or any other process!
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.29.3`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.29.3) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
-- [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.13.7`](https://github.com/prometheus/prometheus/releases/tag/v3.13.7) - The Prometheus monitoring system and time series database.
-- [kubernetes/kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) [`v2.21.0`](https://github.com/kubernetes/kube-state-metrics/releases/tag/v2.21.0) - Add-on agent to generate and expose cluster-level metrics.
-- [kcp-dev/kcp](https://github.com/kcp-dev/kcp) [`v0.33.8`](https://github.com/kcp-dev/kcp/releases/tag/v0.33.8) - Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads.
 
 ### ⭐ Recent Stars
 
