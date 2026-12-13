@@ -36,9 +36,9 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.30.6`](https://github.com/renovatebot/renovate/releases/tag/45.30.6) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [oam-dev/cluster-gateway](https://github.com/oam-dev/cluster-gateway) [`v1.10.0`](https://github.com/oam-dev/cluster-gateway/releases/tag/v1.10.0) - Multi-cluster api gateway based on apiserver-aggregation.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.32.2`](https://github.com/renovatebot/renovate/releases/tag/45.32.2) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [oam-dev/cluster-gateway](https://github.com/oam-dev/cluster-gateway) [`v1.10.0`](https://github.com/oam-dev/cluster-gateway/releases/tag/v1.10.0) - Multi-cluster api gateway based on apiserver-aggregation.
 - [eslint/eslint](https://github.com/eslint/eslint) [`v10.17.0`](https://github.com/eslint/eslint/releases/tag/v10.17.0) - Find and fix problems in your JavaScript code.
 - [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.21`](https://github.com/Homebrew/brew/releases/tag/7.0.21) - 🍺 The Package Manager for Everywhere
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.17.0`](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) - The Prometheus monitoring system and time series database.
