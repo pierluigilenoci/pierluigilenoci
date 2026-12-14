@@ -36,7 +36,9 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.32.2`](https://github.com/renovatebot/renovate/releases/tag/45.32.2) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.34.3`](https://github.com/renovatebot/renovate/releases/tag/45.34.3) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [argoproj/argo-events](https://github.com/argoproj/argo-events) [`v1.9.14`](https://github.com/argoproj/argo-events/releases/tag/v1.9.14) - Event-driven Automation Framework for Kubernetes
+- [kube-logging/logging-operator](https://github.com/kube-logging/logging-operator) [`6.10.0`](https://github.com/kube-logging/logging-operator/releases/tag/6.10.0) - Logging operator for Kubernetes
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
 - [oam-dev/cluster-gateway](https://github.com/oam-dev/cluster-gateway) [`v1.10.0`](https://github.com/oam-dev/cluster-gateway/releases/tag/v1.10.0) - Multi-cluster api gateway based on apiserver-aggregation.
 - [eslint/eslint](https://github.com/eslint/eslint) [`v10.17.0`](https://github.com/eslint/eslint/releases/tag/v10.17.0) - Find and fix problems in your JavaScript code.
@@ -44,8 +46,6 @@ Father and DevOps Engineer in Berlin, Germany
 - [prometheus/prometheus](https://github.com/prometheus/prometheus) [`v3.17.0`](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) - The Prometheus monitoring system and time series database.
 - [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.14.0`](https://github.com/luxury-yacht/app/releases/tag/v2.14.0) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
 - [FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks) [`v4.16.6`](https://github.com/FairwindsOps/goldilocks/releases/tag/v4.16.6) - Get your resource requests &#34;Just Right&#34;
-- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.2`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.2) - C&#43;&#43; port of ZXing
-- [argoproj/argo-cd](https://github.com/argoproj/argo-cd) [`v3.6.6`](https://github.com/argoproj/argo-cd/releases/tag/v3.6.6) - Declarative Continuous Deployment for Kubernetes
 
 ### ⭐ Recent Stars
 
