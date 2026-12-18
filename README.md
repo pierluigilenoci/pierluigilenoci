@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.29.6`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.29.6) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.41.3`](https://github.com/renovatebot/renovate/releases/tag/45.41.3) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
-- [kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) [`v1.36.4`](https://github.com/kubernetes-sigs/azuredisk-csi-driver/releases/tag/v1.36.4) - Azure Disk CSI Driver
+- [kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) [`v1.33.18`](https://github.com/kubernetes-sigs/azuredisk-csi-driver/releases/tag/v1.33.18) - Azure Disk CSI Driver
+- [istio/istio](https://github.com/istio/istio) [`1.30.10`](https://github.com/istio/istio/releases/tag/1.30.10) - Connect, secure, control, and observe services.
+- [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.2`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.2) - A secure low code deception runtime framework, leveraging AI for system virtualization.
+- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.29.6`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.29.6) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 - [kubernetes-sigs/aws-efs-csi-driver](https://github.com/kubernetes-sigs/aws-efs-csi-driver) [`v4.0.1`](https://github.com/kubernetes-sigs/aws-efs-csi-driver/releases/tag/v4.0.1) - CSI Driver for Amazon EFS https://aws.amazon.com/efs/
 - [kubernetes-sigs/gcp-filestore-csi-driver](https://github.com/kubernetes-sigs/gcp-filestore-csi-driver) [`v1.14.5`](https://github.com/kubernetes-sigs/gcp-filestore-csi-driver/releases/tag/v1.14.5) - The Google Cloud Filestore Container Storage Interface (CSI) Plugin.
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd) [`v3.7.0-rc1`](https://github.com/argoproj/argo-cd/releases/tag/v3.7.0-rc1) - Declarative Continuous Deployment for Kubernetes
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.39.1`](https://github.com/renovatebot/renovate/releases/tag/45.39.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) [`7.86.2`](https://github.com/DataDog/datadog-agent/releases/tag/7.86.2) - Main repository for Datadog Agent
-- [kedacore/keda](https://github.com/kedacore/keda) [`v2.21.2`](https://github.com/kedacore/keda/releases/tag/v2.21.2) -  KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes 
-- [GoogleContainerTools/config-sync](https://github.com/GoogleContainerTools/config-sync) [`v1.26.1-rc.1`](https://github.com/GoogleContainerTools/config-sync/releases/tag/v1.26.1-rc.1) - Config Sync - used to sync Git, OCI and Helm charts to your clusters.
 
 ### ⭐ Recent Stars
 
