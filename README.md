@@ -36,8 +36,9 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.43.4`](https://github.com/renovatebot/renovate/releases/tag/45.43.4) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.44.4`](https://github.com/renovatebot/renovate/releases/tag/45.44.4) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [GoogleContainerTools/config-sync](https://github.com/GoogleContainerTools/config-sync) [`v1.26.1`](https://github.com/GoogleContainerTools/config-sync/releases/tag/v1.26.1) - Config Sync - used to sync Git, OCI and Helm charts to your clusters.
 - [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) [`7.86.3`](https://github.com/DataDog/datadog-agent/releases/tag/7.86.3) - Main repository for Datadog Agent
 - [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) [`v4.1.8`](https://github.com/argoproj/argo-workflows/releases/tag/v4.1.8) - Workflow Engine for Kubernetes
 - [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) [`v0.9.2`](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
@@ -45,7 +46,6 @@ Father and DevOps Engineer in Berlin, Germany
 - [kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) [`v1.33.18`](https://github.com/kubernetes-sigs/azuredisk-csi-driver/releases/tag/v1.33.18) - Azure Disk CSI Driver
 - [istio/istio](https://github.com/istio/istio) [`1.30.10`](https://github.com/istio/istio/releases/tag/1.30.10) - Connect, secure, control, and observe services.
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.2`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.2) - A secure low code deception runtime framework, leveraging AI for system virtualization.
-- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.29.6`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.29.6) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 
 ### ⭐ Recent Stars
 
