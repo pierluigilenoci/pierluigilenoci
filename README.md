@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
+- [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.20.12`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.20.12) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.47.6`](https://github.com/renovatebot/renovate/releases/tag/45.47.6) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.44.5`](https://github.com/renovatebot/renovate/releases/tag/45.44.5) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.22`](https://github.com/Homebrew/brew/releases/tag/7.0.22) - 🍺 The Package Manager for Everywhere
+- [kubecost/kubectl-cost](https://github.com/kubecost/kubectl-cost) [`v0.6.7`](https://github.com/kubecost/kubectl-cost/releases/tag/v0.6.7) - CLI for determining the cost of Kubernetes workloads
+- [axios/axios](https://github.com/axios/axios) [`v1.23.0`](https://github.com/axios/axios/releases/tag/v1.23.0) - Promise based HTTP client for the browser and node.js
+- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.0`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.0) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
+- [koordinator-sh/koordinator](https://github.com/koordinator-sh/koordinator) [`v1.9.0`](https://github.com/koordinator-sh/koordinator/releases/tag/v1.9.0) - A QoS-based scheduling system brings optimal layout and status to workloads such as microservices, web services, big data jobs, AI jobs, etc.
+- [kubesphere/kubekey](https://github.com/kubesphere/kubekey) [`iso-latest`](https://github.com/kubesphere/kubekey/releases/tag/iso-latest) - Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳
 - [GoogleContainerTools/config-sync](https://github.com/GoogleContainerTools/config-sync) [`v1.26.1`](https://github.com/GoogleContainerTools/config-sync/releases/tag/v1.26.1) - Config Sync - used to sync Git, OCI and Helm charts to your clusters.
-- [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) [`7.86.3`](https://github.com/DataDog/datadog-agent/releases/tag/7.86.3) - Main repository for Datadog Agent
-- [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) [`v4.1.8`](https://github.com/argoproj/argo-workflows/releases/tag/v4.1.8) - Workflow Engine for Kubernetes
-- [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) [`v0.9.2`](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2) - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
-- [flannel-io/flannel](https://github.com/flannel-io/flannel) [`v0.29.0`](https://github.com/flannel-io/flannel/releases/tag/v0.29.0) - flannel is a network fabric for containers, designed for Kubernetes
-- [kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) [`v1.33.18`](https://github.com/kubernetes-sigs/azuredisk-csi-driver/releases/tag/v1.33.18) - Azure Disk CSI Driver
-- [istio/istio](https://github.com/istio/istio) [`1.30.10`](https://github.com/istio/istio/releases/tag/1.30.10) - Connect, secure, control, and observe services.
-- [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.2`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.2) - A secure low code deception runtime framework, leveraging AI for system virtualization.
 
 ### ⭐ Recent Stars
 
