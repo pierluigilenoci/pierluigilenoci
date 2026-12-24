@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.49.5`](https://github.com/renovatebot/renovate/releases/tag/45.49.5) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [rui314/mold](https://github.com/rui314/mold) [`v3.1.0`](https://github.com/rui314/mold/releases/tag/v3.1.0) - mold 🦠: A Modern Linker in Rust 🦀
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.50.1`](https://github.com/renovatebot/renovate/releases/tag/45.50.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.1`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.1) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
+- [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.3`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.3) - A secure low code deception runtime framework, leveraging AI for system virtualization.
+- [kubesphere/kubekey](https://github.com/kubesphere/kubekey) [`iso-latest`](https://github.com/kubesphere/kubekey/releases/tag/iso-latest) - Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳
 - [containerd/containerd](https://github.com/containerd/containerd) [`v2.0.15`](https://github.com/containerd/containerd/releases/tag/v2.0.15) - An open and reliable container runtime
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.26.15`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.26.15) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 - [grafana/grafana](https://github.com/grafana/grafana) [`v13.1.13`](https://github.com/grafana/grafana/releases/tag/v13.1.13) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 - [DataDog/datadog-agent](https://github.com/DataDog/datadog-agent) [`7.87.0`](https://github.com/DataDog/datadog-agent/releases/tag/7.87.0) - Main repository for Datadog Agent
-- [angular-eslint/angular-eslint](https://github.com/angular-eslint/angular-eslint) [`v22.9.0`](https://github.com/angular-eslint/angular-eslint/releases/tag/v22.9.0) - :sparkles: Monorepo for all the tooling related to using ESLint with Angular
-- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.22`](https://github.com/Homebrew/brew/releases/tag/7.0.22) - 🍺 The Package Manager for Everywhere
-- [kubecost/kubectl-cost](https://github.com/kubecost/kubectl-cost) [`v0.6.7`](https://github.com/kubecost/kubectl-cost/releases/tag/v0.6.7) - CLI for determining the cost of Kubernetes workloads
-- [axios/axios](https://github.com/axios/axios) [`v1.23.0`](https://github.com/axios/axios/releases/tag/v1.23.0) - Promise based HTTP client for the browser and node.js
 
 ### ⭐ Recent Stars
 
