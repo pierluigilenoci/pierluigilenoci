@@ -36,7 +36,7 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.55.1`](https://github.com/renovatebot/renovate/releases/tag/45.55.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.56.4`](https://github.com/renovatebot/renovate/releases/tag/45.56.4) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
 - [kubecost/kubectl-cost](https://github.com/kubecost/kubectl-cost) [`v0.7.0`](https://github.com/kubecost/kubectl-cost/releases/tag/v0.7.0) - CLI for determining the cost of Kubernetes workloads
 - [containers/nri-plugins](https://github.com/containers/nri-plugins) [`v0.16.0`](https://github.com/containers/nri-plugins/releases/tag/v0.16.0) - A collection of community maintained NRI plugins
