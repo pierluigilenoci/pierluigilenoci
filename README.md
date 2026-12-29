@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.56.4`](https://github.com/renovatebot/renovate/releases/tag/45.56.4) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.2`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.2) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.15.1`](https://github.com/luxury-yacht/app/releases/tag/v2.15.1) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.23`](https://github.com/Homebrew/brew/releases/tag/7.0.23) - 🍺 The Package Manager for Everywhere
+- [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.3`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.3) - C&#43;&#43; port of ZXing
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.57.0`](https://github.com/renovatebot/renovate/releases/tag/45.57.0) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [warm-metal/container-image-csi-driver](https://github.com/warm-metal/container-image-csi-driver) [`v1.2.19`](https://github.com/warm-metal/container-image-csi-driver/releases/tag/v1.2.19) - Kubernetes CSI driver for mounting image
 - [kubecost/kubectl-cost](https://github.com/kubecost/kubectl-cost) [`v0.7.0`](https://github.com/kubecost/kubectl-cost/releases/tag/v0.7.0) - CLI for determining the cost of Kubernetes workloads
 - [containers/nri-plugins](https://github.com/containers/nri-plugins) [`v0.16.0`](https://github.com/containers/nri-plugins/releases/tag/v0.16.0) - A collection of community maintained NRI plugins
 - [kubernetes-sigs/kindnet](https://github.com/kubernetes-sigs/kindnet) [`v1.1.0`](https://github.com/kubernetes-sigs/kindnet/releases/tag/v1.1.0) - minimalistic Kubernetes network plugin that just works
-- [rui314/mold](https://github.com/rui314/mold) [`v3.1.0`](https://github.com/rui314/mold/releases/tag/v3.1.0) - mold 🦠: A Modern Linker in Rust 🦀
-- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.1`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.1) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
-- [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.3`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.3) - A secure low code deception runtime framework, leveraging AI for system virtualization.
-- [kubesphere/kubekey](https://github.com/kubesphere/kubekey) [`iso-latest`](https://github.com/kubesphere/kubekey/releases/tag/iso-latest) - Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳
-- [containerd/containerd](https://github.com/containerd/containerd) [`v2.0.15`](https://github.com/containerd/containerd/releases/tag/v2.0.15) - An open and reliable container runtime
 
 ### ⭐ Recent Stars
 
