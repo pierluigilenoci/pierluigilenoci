@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.2`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.2) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.60.0`](https://github.com/renovatebot/renovate/releases/tag/45.60.0) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [kubesphere/kubekey](https://github.com/kubesphere/kubekey) [`v4.0.11-alpha.0`](https://github.com/kubesphere/kubekey/releases/tag/v4.0.11-alpha.0) - Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.24`](https://github.com/Homebrew/brew/releases/tag/7.0.24) - 🍺 The Package Manager for Everywhere
+- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.2`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.2) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
 - [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.15.1`](https://github.com/luxury-yacht/app/releases/tag/v2.15.1) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
-- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.23`](https://github.com/Homebrew/brew/releases/tag/7.0.23) - 🍺 The Package Manager for Everywhere
 - [zxing-cpp/zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) [`v3.2.3`](https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.3) - C&#43;&#43; port of ZXing
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.57.0`](https://github.com/renovatebot/renovate/releases/tag/45.57.0) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [warm-metal/container-image-csi-driver](https://github.com/warm-metal/container-image-csi-driver) [`v1.2.19`](https://github.com/warm-metal/container-image-csi-driver/releases/tag/v1.2.19) - Kubernetes CSI driver for mounting image
 - [kubecost/kubectl-cost](https://github.com/kubecost/kubectl-cost) [`v0.7.0`](https://github.com/kubecost/kubectl-cost/releases/tag/v0.7.0) - CLI for determining the cost of Kubernetes workloads
 - [containers/nri-plugins](https://github.com/containers/nri-plugins) [`v0.16.0`](https://github.com/containers/nri-plugins/releases/tag/v0.16.0) - A collection of community maintained NRI plugins
-- [kubernetes-sigs/kindnet](https://github.com/kubernetes-sigs/kindnet) [`v1.1.0`](https://github.com/kubernetes-sigs/kindnet/releases/tag/v1.1.0) - minimalistic Kubernetes network plugin that just works
 
 ### ⭐ Recent Stars
 
