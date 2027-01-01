@@ -36,16 +36,16 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.60.8`](https://github.com/renovatebot/renovate/releases/tag/45.60.8) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [kubernetes-sigs/aws-efs-csi-driver](https://github.com/kubernetes-sigs/aws-efs-csi-driver) [`helm-chart-aws-efs-csi-driver-5.0.2`](https://github.com/kubernetes-sigs/aws-efs-csi-driver/releases/tag/helm-chart-aws-efs-csi-driver-5.0.2) - CSI Driver for Amazon EFS https://aws.amazon.com/efs/
+- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.25`](https://github.com/Homebrew/brew/releases/tag/7.0.25) - 🍺 The Package Manager for Everywhere
+- [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.15.2`](https://github.com/luxury-yacht/app/releases/tag/v2.15.2) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
 - [kubesphere/kubekey](https://github.com/kubesphere/kubekey) [`v4.0.11-alpha.1`](https://github.com/kubesphere/kubekey/releases/tag/v4.0.11-alpha.1) - Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.60.4`](https://github.com/renovatebot/renovate/releases/tag/45.60.4) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [pingcap/tidb-operator](https://github.com/pingcap/tidb-operator) [`v2.2.0-alpha.15`](https://github.com/pingcap/tidb-operator/releases/tag/v2.2.0-alpha.15) - TiDB operator creates and manages TiDB clusters running in Kubernetes.
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.30.2`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.30.2) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
-- [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.4`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.4) - A secure low code deception runtime framework, leveraging AI for system virtualization.
 - [gianlucam76/k8s-cleaner](https://github.com/gianlucam76/k8s-cleaner) [`v0.25.0`](https://github.com/gianlucam76/k8s-cleaner/releases/tag/v0.25.0) - Cleaner is a Kubernetes controller that identifies unused or unhealthy resources, helping you maintain a streamlined and efficient Kubernetes cluster. It provides flexible scheduling, label filtering, Lua-based selection criteria, resource removal or update and notifications via Slack, Webex and Discord. it can also automate clusters operations.
-- [alibaba/nacos](https://github.com/alibaba/nacos) [`3.3.2`](https://github.com/alibaba/nacos/releases/tag/3.3.2) - an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
-- [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.24`](https://github.com/Homebrew/brew/releases/tag/7.0.24) - 🍺 The Package Manager for Everywhere
-- [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) [`v2.14.2`](https://github.com/kubenetworks/kubevpn/releases/tag/v2.14.2) - KubeVPN offers a Cloud Native Dev Environment that connects to kubernetes cluster network. 
 
 ### ⭐ Recent Stars
 
