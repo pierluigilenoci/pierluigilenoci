@@ -36,8 +36,9 @@ Father and DevOps Engineer in Berlin, Germany
 
 ### 🔭 Latest releases I've contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.60.8`](https://github.com/renovatebot/renovate/releases/tag/45.60.8) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) [`45.61.1`](https://github.com/renovatebot/renovate/releases/tag/45.61.1) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) [`nightly`](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) - A browser automation framework and ecosystem.
+- [angular-eslint/angular-eslint](https://github.com/angular-eslint/angular-eslint) [`v22.9.1`](https://github.com/angular-eslint/angular-eslint/releases/tag/v22.9.1) - :sparkles: Monorepo for all the tooling related to using ESLint with Angular
 - [kubernetes-sigs/aws-efs-csi-driver](https://github.com/kubernetes-sigs/aws-efs-csi-driver) [`helm-chart-aws-efs-csi-driver-5.0.2`](https://github.com/kubernetes-sigs/aws-efs-csi-driver/releases/tag/helm-chart-aws-efs-csi-driver-5.0.2) - CSI Driver for Amazon EFS https://aws.amazon.com/efs/
 - [Homebrew/brew](https://github.com/Homebrew/brew) [`7.0.25`](https://github.com/Homebrew/brew/releases/tag/7.0.25) - 🍺 The Package Manager for Everywhere
 - [luxury-yacht/app](https://github.com/luxury-yacht/app) [`v2.15.2`](https://github.com/luxury-yacht/app/releases/tag/v2.15.2) - Luxury Yacht - A cross-platform app for managing Kubernetes clusters and resources
@@ -45,7 +46,6 @@ Father and DevOps Engineer in Berlin, Germany
 - [pingcap/tidb-operator](https://github.com/pingcap/tidb-operator) [`v2.2.0-alpha.15`](https://github.com/pingcap/tidb-operator/releases/tag/v2.2.0-alpha.15) - TiDB operator creates and manages TiDB clusters running in Kubernetes.
 - [kubernetes-sigs/gcp-compute-persistent-disk-csi-driver](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver) [`v1.30.2`](https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver/releases/tag/v1.30.2) - The Google Compute Engine Persistent Disk (GCE PD) Container Storage Interface (CSI) Storage Plugin.
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) [`v3.10.4`](https://github.com/beelzebub-labs/beelzebub/releases/tag/v3.10.4) - A secure low code deception runtime framework, leveraging AI for system virtualization.
-- [gianlucam76/k8s-cleaner](https://github.com/gianlucam76/k8s-cleaner) [`v0.25.0`](https://github.com/gianlucam76/k8s-cleaner/releases/tag/v0.25.0) - Cleaner is a Kubernetes controller that identifies unused or unhealthy resources, helping you maintain a streamlined and efficient Kubernetes cluster. It provides flexible scheduling, label filtering, Lua-based selection criteria, resource removal or update and notifications via Slack, Webex and Discord. it can also automate clusters operations.
 
 ### ⭐ Recent Stars
 
